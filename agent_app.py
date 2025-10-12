@@ -1,4 +1,16 @@
 import streamlit as st
+
+st.markdown(
+    '<meta name="google-site-verification" content="fKXxJI_IajF4xQRJIL0HEX_gY9V2aJmR9T0TWNkVXHY" />',
+    unsafe_allow_html=True
+)
+
+
+
+
+
+
+import streamlit as st
 from groq import Groq
 from dotenv import load_dotenv
 import os
